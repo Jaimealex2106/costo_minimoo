@@ -1,0 +1,32 @@
+{
+  "name": "project_io",
+  "productName": "Costo Minimo",
+  "version": "1.0.0",
+  "description": "App de escritorio de Costo Minimo con HTML/CSS/JS y Electron",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64",
+    "test": "node tests/run_tests.js"
+  },
+  "devDependencies": {
+    "electron": "^26.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.tuempresa.miappdesktop",
+    "files": [
+      "src/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "src/assets/logo.png",
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
